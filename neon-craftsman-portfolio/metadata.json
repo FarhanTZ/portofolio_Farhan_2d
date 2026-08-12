@@ -1,0 +1,6 @@
+{
+  "name": "Neon Craftsman Portfolio",
+  "description": "Retro-futuristic cyberpunk 16-bit interactive developer portfolio and lab featuring isometric zones, interactive mini-games, skill workshop, history hall, and interactive lounge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
